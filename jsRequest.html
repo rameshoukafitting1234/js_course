@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="content">
+
+    </div>
+    <h2>hello js</h2>
+</body>
+
+
+
+
+<script>
+    let request=new XMLHttpRequest()
+    request.open("GET","https://jsonplaceholder.typicode.com/posts")
+    request.responseType="json"
+    request.send()
+    request.onload=function(){
+        let posts =request.response
+        for(post of posts){
+            document.getElementById("content").innerHTML += `<h1>${post.title}</h1>`           
+             console.log(post.title)
+        }
+    }
+    function createNewPost(){
+        let request=new XMLHttpRequest()
+        request.open("post","https://jsonplaceholder.typicode.com/posts")
+        request.responseType="json"
+        request.send()
+        
+    }
+</script>
+</html>

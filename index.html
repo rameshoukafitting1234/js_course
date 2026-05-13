@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<img id="myImage" src="pic_bulboff.gif" style="width:100px">
+<button id="onBtn">Turn ON</button>
+<button id="offBtn">Turn OFF</button>
+
+<script>
+  let image = document.getElementById("myImage")
+
+  let onBtn = document.getElementById("onBtn")
+  let offBtn = document.getElementById("offBtn")
+
+  onBtn.addEventListener("click", function () {
+    image.src = "pic_bulbon.gif"
+  })
+
+  offBtn.addEventListener("click", function () {
+    image.src = "pic_bulboff.gif"
+  })
+</script>
+
+</body>
+</html>
